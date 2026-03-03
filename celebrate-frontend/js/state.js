@@ -2,7 +2,7 @@
    CelebrateHub - Core State & API Config
    ============================================================ */
 
-var API_BASE = 'http://localhost:5000/api';
+var API_BASE = 'https://celebratehub-backend-api.onrender.com/api';
 
 var SERVICE_ICONS = {
   'Catering':'🍽️','Photography':'📸','Decoration':'🎨',
